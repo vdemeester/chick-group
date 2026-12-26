@@ -8,16 +8,16 @@
 
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "gh-news";
-  version = "0.18.0";
+  version = "0.19.0";
 
   src = fetchFromGitHub {
     owner = "chmouel";
     repo = "gh-news";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-FzOcusIiwo2FNxfeXjj1rY13jXZq9j3snI2NYmUQxaI=";
+    hash = "sha256-ZuOUhwv+Ig3PNTAB/WYJoeYIzmXV/664RDzMT0XzcnA=";
   };
 
-  cargoHash = "sha256-rCIpKXfwin0p1zT+N3ZfPdNhzPIa2112rEJs7pZc4XE=";
+  cargoHash = "sha256-lIBWUrG5AeiFBV1shpPADDfkwUc2nY9nReGt54TNcQU=";
 
   nativeBuildInputs = [
     pkg-config
