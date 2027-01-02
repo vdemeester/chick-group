@@ -9,16 +9,16 @@
 
 buildGoModule (finalAttrs: {
   pname = "lazyworktree";
-  version = "1.52.0";
+  version = "1.55.0";
 
   src = fetchFromGitHub {
     owner = "chmouel";
     repo = "lazyworktree";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-JQaZgWSEiSFKl8UUSErBnyXezCk1rS4aB9ohtYDJVYs=";
+    hash = "sha256-dTaUikD7oHxuQKpto8gSO/+6wzyUwq5Q1IQ6q3F9wUw=";
   };
 
-  vendorHash = "sha256-9VP6ZIzEm62Rpzt11X01Ni48aANo4NAHF4TCCpGyWN0=";
+  vendorHash = "sha256-bEBy9i6F1aUMADj/ChTuQuHZrE612CsbRahupJBI71Y=";
 
   nativeBuildInputs = [ installShellFiles ];
 
